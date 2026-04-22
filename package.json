@@ -87,14 +87,14 @@
 		"terser": "^5.14.2",
 		"ts-node": "^10.6.0",
 		"typescript": "^5.9.3",
-		"vite": "^7.1.11",
+		"vite": "^7.3.2",
 		"vscode-css-languageservice": "6.2.14",
 		"vscode-html-languageservice": "5.2.0",
 		"vscode-json-languageservice": "5.3.11",
 		"vscode-languageserver-textdocument": "^1.0.11",
 		"vscode-languageserver-types": "3.17.5",
 		"vscode-uri": "3.0.8",
-		"webpack": "^5.76.0",
+		"webpack": "^5.106.2",
 		"yaserver": "^0.4.0"
 	},
 	"alias": {
